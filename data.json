@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-11-30T06:25+03:00",
+"checked_at": "2026-11-30T18:21+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -104,14 +104,14 @@
 "price": 51.75,
 "now": 24.92,
 "pct": 51.85,
-"stock": "lowStock"
+"stock": "outOfStock"
 },
 "85222B0020": {
 "name": "BLADE, FR WIPER, LH",
 "price": 195.5,
 "now": 87.78,
 "pct": 55.1,
-"stock": "lowStock"
+"stock": "outOfStock"
 },
 "85212B0020": {
 "name": "BLADE, FR WIPER, RH",
@@ -132,7 +132,7 @@
 "price": 141.45,
 "now": 59.89,
 "pct": 57.66,
-"stock": "inStock"
+"stock": "outOfStock"
 },
 "160310Y010": {
 "name": "INLET SUB-ASSY WATE",
@@ -146,7 +146,7 @@
 "price": 683.1,
 "now": 315.51,
 "pct": 53.81,
-"stock": "lowStock"
+"stock": "outOfStock"
 },
 "88501BZ160": {
 "name": "EVAPORATOR SUB-ASSY",
@@ -209,7 +209,7 @@
 "price": 1360.45,
 "now": 606.87,
 "pct": 55.39,
-"stock": "lowStock"
+"stock": "outOfStock"
 },
 "48069BZ390": {
 "name": "ARM SUB-ASSY FR SUSPENSION LOWER NO.1 LH",
@@ -251,11 +251,17 @@
 "price": 266.8,
 "now": 139.91,
 "pct": 47.56,
-"stock": "lowStock"
+"stock": "outOfStock"
 }
 },
 "failed": [],
 "history": [
+{
+"at": "2026-11-30T18:21+03:00",
+"ok": 36,
+"total": 36,
+"changes": 6
+},
 {
 "at": "2026-11-30T06:25+03:00",
 "ok": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 0
-},
-{
-"at": "2026-11-24T11:41+03:00",
-"ok": 36,
-"total": 36,
-"changes": 1
 }
 ]
 }
