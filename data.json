@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-11-30T18:21+03:00",
+"checked_at": "2026-12-01T09:50+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -11,8 +11,8 @@
 "88568BZ050": {
 "name": "FILTER AIR",
 "price": 434.7,
-"now": 167.92,
-"pct": 61.37,
+"now": 369.5,
+"pct": 15,
 "stock": "lowStock"
 },
 "23300BZ010": {
@@ -60,15 +60,15 @@
 "9004A43022": {
 "name": "GASKET",
 "price": 5.05,
-"now": 2.13,
-"pct": 57.82,
-"stock": "inStock"
+"now": 4.29,
+"pct": 15.05,
+"stock": "lowStock"
 },
 "35168B1060": {
 "name": "GASKET TRANSMISSION",
 "price": 57.5,
-"now": 24.64,
-"pct": 57.15,
+"now": 48.88,
+"pct": 14.99,
 "stock": "outOfStock"
 },
 "04465BZ250": {
@@ -95,22 +95,22 @@
 "85214B1070": {
 "name": "RUBBER, WIPER BLADE",
 "price": 69,
-"now": 28.15,
-"pct": 59.2,
+"now": 58.65,
+"pct": 15,
 "stock": "inStock"
 },
 "85243BZ080": {
 "name": "RUBBER, RR WIPER BLA",
 "price": 51.75,
-"now": 24.92,
-"pct": 51.85,
+"now": 43.99,
+"pct": 15,
 "stock": "outOfStock"
 },
 "85222B0020": {
 "name": "BLADE, FR WIPER, LH",
 "price": 195.5,
-"now": 87.78,
-"pct": 55.1,
+"now": 195.5,
+"pct": 0,
 "stock": "outOfStock"
 },
 "85212B0020": {
@@ -130,8 +130,8 @@
 "16401BZ050": {
 "name": "cAP SUB-ASSY RADIAT",
 "price": 141.45,
-"now": 59.89,
-"pct": 57.66,
+"now": 120.23,
+"pct": 15,
 "stock": "outOfStock"
 },
 "160310Y010": {
@@ -144,8 +144,8 @@
 "16100B9490": {
 "name": "PUMP ASSY WATER",
 "price": 683.1,
-"now": 315.51,
-"pct": 53.81,
+"now": 580.64,
+"pct": 15,
 "stock": "outOfStock"
 },
 "88501BZ160": {
@@ -165,16 +165,16 @@
 "9004A91067": {
 "name": "BELT V-RIBBED",
 "price": 341.55,
-"now": 153.62,
-"pct": 55.02,
+"now": 290.32,
+"pct": 15,
 "stock": "lowStock"
 },
 "9004A19002": {
 "name": "COIL IGNITION",
 "price": 585.35,
-"now": 358.29,
-"pct": 38.79,
-"stock": "inStock"
+"now": 585.35,
+"pct": 0,
+"stock": "lowStock"
 },
 "48510BZD00": {
 "name": "ABSORBER ASSY, SHOCK",
@@ -186,29 +186,29 @@
 "48520BZ840": {
 "name": "ABSORBER ASSY SHOCK FR LH",
 "price": 1183.35,
-"now": 547.41,
-"pct": 53.74,
+"now": 1183.35,
+"pct": 0,
 "stock": "lowStock"
 },
 "48530BZ200": {
 "name": "ABSORBER ASSY, SHOCK",
 "price": 458.85,
-"now": 215.55,
-"pct": 53.02,
+"now": 458.85,
+"pct": 0,
 "stock": "lowStock"
 },
 "48609BZ070": {
 "name": "SUPPORT SUB-ASSY FR",
 "price": 535.9,
-"now": 247.63,
-"pct": 53.79,
-"stock": "lowStock"
+"now": 535.9,
+"pct": 0,
+"stock": "outOfStock"
 },
 "48068BZ390": {
 "name": "ARM SUB-ASSY, SUSPEN",
 "price": 1360.45,
-"now": 606.87,
-"pct": 55.39,
+"now": 1360.45,
+"pct": 0,
 "stock": "outOfStock"
 },
 "48069BZ390": {
@@ -221,9 +221,9 @@
 "48820BZ070": {
 "name": "LINK ASSY, FR STABIL",
 "price": 426.65,
-"now": 210.42,
-"pct": 50.68,
-"stock": "inStock"
+"now": 426.65,
+"pct": 0,
+"stock": "lowStock"
 },
 "48815BZ270": {
 "name": "BUSH, STABILIZER",
@@ -235,8 +235,8 @@
 "45046BZ210": {
 "name": "\"END SUB-ASSY, TIE RO\"",
 "price": 289.8,
-"now": 139.81,
-"pct": 51.76,
+"now": 289.8,
+"pct": 0,
 "stock": "lowStock"
 },
 "12361BZ200": {
@@ -249,13 +249,19 @@
 "12371BZ170": {
 "name": "INSULATOR ENGINE MO",
 "price": 266.8,
-"now": 139.91,
-"pct": 47.56,
+"now": 266.8,
+"pct": 0,
 "stock": "outOfStock"
 }
 },
 "failed": [],
 "history": [
+{
+"at": "2026-12-01T09:50+03:00",
+"ok": 36,
+"total": 36,
+"changes": 17
+},
 {
 "at": "2026-11-30T18:21+03:00",
 "ok": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 3
-},
-{
-"at": "2026-11-25T03:41+03:00",
-"ok": 36,
-"total": 36,
-"changes": 0
 }
 ]
 }
