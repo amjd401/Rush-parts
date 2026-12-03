@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-02T07:25+03:00",
+"checked_at": "2026-12-03T07:57+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -62,7 +62,7 @@
 "price": 5.05,
 "now": 4.29,
 "pct": 15.05,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "35168B1060": {
 "name": "GASKET TRANSMISSION",
@@ -221,8 +221,8 @@
 "48820BZ070": {
 "name": "LINK ASSY, FR STABIL",
 "price": 426.65,
-"now": 426.65,
-"pct": 0,
+"now": null,
+"pct": 32,
 "stock": "lowStock"
 },
 "48815BZ270": {
@@ -256,6 +256,12 @@
 },
 "failed": [],
 "history": [
+{
+"at": "2026-12-03T07:57+03:00",
+"ok": 36,
+"total": 36,
+"changes": 2
+},
 {
 "at": "2026-12-02T07:25+03:00",
 "ok": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 4
-},
-{
-"at": "2026-11-25T22:55+03:00",
-"ok": 36,
-"total": 36,
-"changes": 0
 }
 ]
 }
