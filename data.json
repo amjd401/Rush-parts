@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-05T07:19+03:00",
+"checked_at": "2026-12-05T17:18+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -34,7 +34,7 @@
 "price": 280.6,
 "now": 238.51,
 "pct": 15,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "0888681895": {
 "name": "ATF T4 4L",
@@ -62,7 +62,7 @@
 "price": 5.05,
 "now": 4.29,
 "pct": 15.05,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "35168B1060": {
 "name": "GASKET TRANSMISSION",
@@ -104,7 +104,7 @@
 "price": 51.75,
 "now": 43.99,
 "pct": 15,
-"stock": "outOfStock"
+"stock": "lowStock"
 },
 "85222B0020": {
 "name": "BLADE, FR WIPER, LH",
@@ -139,7 +139,7 @@
 "price": 336.95,
 "now": 286.41,
 "pct": 15,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "16100B9490": {
 "name": "PUMP ASSY WATER",
@@ -257,6 +257,12 @@
 "failed": [],
 "history": [
 {
+"at": "2026-12-05T17:18+03:00",
+"ok": 36,
+"total": 36,
+"changes": 4
+},
+{
 "at": "2026-12-05T07:19+03:00",
 "ok": 36,
 "total": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 2
-},
-{
-"at": "2026-11-28T10:42+03:00",
-"ok": 36,
-"total": 36,
-"changes": 3
 }
 ]
 }
