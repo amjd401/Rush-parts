@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-04T17:45+03:00",
+"checked_at": "2026-12-05T07:19+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -46,8 +46,8 @@
 "0888581016": {
 "name": "DIFFRNTL GR OIL 1L",
 "price": 101.2,
-"now": null,
-"pct": 32,
+"now": 101.2,
+"pct": 0,
 "stock": "outOfStock"
 },
 "0882380270": {
@@ -214,8 +214,8 @@
 "48069BZ390": {
 "name": "ARM SUB-ASSY FR SUSPENSION LOWER NO.1 LH",
 "price": 1360.45,
-"now": null,
-"pct": 32,
+"now": 1360.45,
+"pct": 0,
 "stock": "inStock"
 },
 "48820BZ070": {
@@ -256,6 +256,12 @@
 },
 "failed": [],
 "history": [
+{
+"at": "2026-12-05T07:19+03:00",
+"ok": 36,
+"total": 36,
+"changes": 2
+},
 {
 "at": "2026-12-04T17:45+03:00",
 "ok": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 3
-},
-{
-"at": "2026-11-27T18:00+03:00",
-"ok": 36,
-"total": 36,
-"changes": 0
 }
 ]
 }
