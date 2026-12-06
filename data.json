@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-06T06:55+03:00",
+"checked_at": "2026-12-06T16:24+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -53,8 +53,8 @@
 "0882380270": {
 "name": "BRAKE FLUID DOT3",
 "price": 55.78,
-"now": 47.41,
-"pct": 15.01,
+"now": null,
+"pct": 15.02,
 "stock": "inStock"
 },
 "9004A43022": {
@@ -216,7 +216,7 @@
 "price": 1360.45,
 "now": 1360.45,
 "pct": 0,
-"stock": "inStock"
+"stock": "lowStock"
 },
 "48820BZ070": {
 "name": "LINK ASSY, FR STABIL",
@@ -256,6 +256,12 @@
 },
 "failed": [],
 "history": [
+{
+"at": "2026-12-06T16:24+03:00",
+"ok": 36,
+"total": 36,
+"changes": 2
+},
 {
 "at": "2026-12-06T06:55+03:00",
 "ok": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 2
-},
-{
-"at": "2026-11-29T06:44+03:00",
-"ok": 36,
-"total": 36,
-"changes": 0
 }
 ]
 }
