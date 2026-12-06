@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-05T17:18+03:00",
+"checked_at": "2026-12-06T06:55+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -83,7 +83,7 @@
 "price": 510.6,
 "now": 434.01,
 "pct": 15,
-"stock": "inStock"
+"stock": "lowStock"
 },
 "85214B2290": {
 "name": "RUBBER, WIPER BLADE",
@@ -146,14 +146,14 @@
 "price": 683.1,
 "now": 580.64,
 "pct": 15,
-"stock": "outOfStock"
+"stock": "inStock"
 },
 "88501BZ160": {
 "name": "EVAPORATOR SUB-ASSY",
 "price": 1999.85,
 "now": 1999.85,
 "pct": 0,
-"stock": "inStock"
+"stock": "lowStock"
 },
 "9004A91068": {
 "name": "PLUG  SPARK",
@@ -257,6 +257,12 @@
 "failed": [],
 "history": [
 {
+"at": "2026-12-06T06:55+03:00",
+"ok": 36,
+"total": 36,
+"changes": 3
+},
+{
 "at": "2026-12-05T17:18+03:00",
 "ok": 36,
 "total": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 0
-},
-{
-"at": "2026-11-28T19:52+03:00",
-"ok": 36,
-"total": 36,
-"changes": 2
 }
 ]
 }
