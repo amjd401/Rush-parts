@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-06T16:24+03:00",
+"checked_at": "2026-12-07T06:26+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -53,8 +53,8 @@
 "0882380270": {
 "name": "BRAKE FLUID DOT3",
 "price": 55.78,
-"now": null,
-"pct": 15.02,
+"now": 47.41,
+"pct": 15.01,
 "stock": "inStock"
 },
 "9004A43022": {
@@ -223,7 +223,7 @@
 "price": 426.65,
 "now": 426.65,
 "pct": 0,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "48815BZ270": {
 "name": "BUSH, STABILIZER",
@@ -256,6 +256,12 @@
 },
 "failed": [],
 "history": [
+{
+"at": "2026-12-07T06:26+03:00",
+"ok": 36,
+"total": 36,
+"changes": 2
+},
 {
 "at": "2026-12-06T16:24+03:00",
 "ok": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 1
-},
-{
-"at": "2026-11-29T16:19+03:00",
-"ok": 36,
-"total": 36,
-"changes": 2
 }
 ]
 }
