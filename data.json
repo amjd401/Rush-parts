@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-07T06:26+03:00",
+"checked_at": "2026-12-07T18:11+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -53,8 +53,8 @@
 "0882380270": {
 "name": "BRAKE FLUID DOT3",
 "price": 55.78,
-"now": 47.41,
-"pct": 15.01,
+"now": 22.81,
+"pct": 59.11,
 "stock": "inStock"
 },
 "9004A43022": {
@@ -74,8 +74,8 @@
 "04465BZ250": {
 "name": "PAD KIT, DISC BRAKE",
 "price": 579.6,
-"now": 492.66,
-"pct": 15,
+"now": 304.29,
+"pct": 47.5,
 "stock": "inStock"
 },
 "04495BZ160": {
@@ -153,7 +153,7 @@
 "price": 1999.85,
 "now": 1999.85,
 "pct": 0,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "9004A91068": {
 "name": "PLUG  SPARK",
@@ -174,7 +174,7 @@
 "price": 585.35,
 "now": 585.35,
 "pct": 0,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "48510BZD00": {
 "name": "ABSORBER ASSY, SHOCK",
@@ -257,6 +257,12 @@
 "failed": [],
 "history": [
 {
+"at": "2026-12-07T18:11+03:00",
+"ok": 36,
+"total": 36,
+"changes": 4
+},
+{
 "at": "2026-12-07T06:26+03:00",
 "ok": 36,
 "total": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 6
-},
-{
-"at": "2026-11-30T06:25+03:00",
-"ok": 36,
-"total": 36,
-"changes": 1
 }
 ]
 }
