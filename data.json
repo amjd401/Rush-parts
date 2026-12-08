@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-07T18:11+03:00",
+"checked_at": "2026-12-08T07:20+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -111,7 +111,7 @@
 "price": 195.5,
 "now": 195.5,
 "pct": 0,
-"stock": "outOfStock"
+"stock": "lowStock"
 },
 "85212B0020": {
 "name": "BLADE, FR WIPER, RH",
@@ -257,6 +257,12 @@
 "failed": [],
 "history": [
 {
+"at": "2026-12-08T07:20+03:00",
+"ok": 36,
+"total": 36,
+"changes": 1
+},
+{
 "at": "2026-12-07T18:11+03:00",
 "ok": 36,
 "total": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 17
-},
-{
-"at": "2026-11-30T18:21+03:00",
-"ok": 36,
-"total": 36,
-"changes": 6
 }
 ]
 }
