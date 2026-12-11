@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-10T09:49+03:00",
+"checked_at": "2026-12-11T03:03+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -202,7 +202,7 @@
 "price": 535.9,
 "now": 535.9,
 "pct": 0,
-"stock": "outOfStock"
+"stock": "lowStock"
 },
 "48068BZ390": {
 "name": "ARM SUB-ASSY, SUSPEN",
@@ -216,7 +216,7 @@
 "price": 1360.45,
 "now": 1360.45,
 "pct": 0,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "48820BZ070": {
 "name": "LINK ASSY, FR STABIL",
@@ -256,6 +256,12 @@
 },
 "failed": [],
 "history": [
+{
+"at": "2026-12-11T03:03+03:00",
+"ok": 36,
+"total": 36,
+"changes": 2
+},
 {
 "at": "2026-12-10T09:49+03:00",
 "ok": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 2
-},
-{
-"at": "2026-12-04T17:45+03:00",
-"ok": 36,
-"total": 36,
-"changes": 0
 }
 ]
 }
