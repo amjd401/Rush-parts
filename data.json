@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-11T17:58+03:00",
+"checked_at": "2026-12-12T10:41+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -55,7 +55,7 @@
 "price": 55.78,
 "now": 22.81,
 "pct": 59.11,
-"stock": "inStock"
+"stock": "lowStock"
 },
 "9004A43022": {
 "name": "GASKET",
@@ -202,7 +202,7 @@
 "price": 535.9,
 "now": 535.9,
 "pct": 0,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "48068BZ390": {
 "name": "ARM SUB-ASSY, SUSPEN",
@@ -256,6 +256,12 @@
 },
 "failed": [],
 "history": [
+{
+"at": "2026-12-12T10:41+03:00",
+"ok": 36,
+"total": 36,
+"changes": 2
+},
 {
 "at": "2026-12-11T17:58+03:00",
 "ok": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 3
-},
-{
-"at": "2026-12-05T17:18+03:00",
-"ok": 36,
-"total": 36,
-"changes": 4
 }
 ]
 }
