@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-13T03:02+03:00",
+"checked_at": "2026-12-13T16:21+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -18,9 +18,9 @@
 "23300BZ010": {
 "name": "FILTER ASSY FUEL",
 "price": 454.25,
-"now": 386.11,
-"pct": 15,
-"stock": "inStock"
+"now": 264,
+"pct": 41.88,
+"stock": "lowStock"
 },
 "15601BZ030": {
 "name": "ELEMENT SUB-ASSY OI",
@@ -81,8 +81,8 @@
 "04495BZ160": {
 "name": "SHOE KIT, BRAKE, RR",
 "price": 510.6,
-"now": 434.01,
-"pct": 15,
+"now": 249.38,
+"pct": 51.16,
 "stock": "inStock"
 },
 "85214B2290": {
@@ -116,15 +116,15 @@
 "85212B0020": {
 "name": "BLADE, FR WIPER, RH",
 "price": 345,
-"now": 345,
-"pct": 0,
+"now": 160.96,
+"pct": 53.34,
 "stock": "lowStock"
 },
 "85242BZ160": {
 "name": "BLADE, RR WIPER",
 "price": 144.9,
-"now": 144.9,
-"pct": 0,
+"now": 71.48,
+"pct": 50.67,
 "stock": "inStock"
 },
 "16401BZ050": {
@@ -137,9 +137,9 @@
 "160310Y010": {
 "name": "INLET SUB-ASSY WATE",
 "price": 336.95,
-"now": 286.41,
-"pct": 15,
-"stock": "inStock"
+"now": 160.16,
+"pct": 52.47,
+"stock": "lowStock"
 },
 "16100B9490": {
 "name": "PUMP ASSY WATER",
@@ -151,8 +151,8 @@
 "88501BZ160": {
 "name": "EVAPORATOR SUB-ASSY",
 "price": 1999.85,
-"now": 1999.85,
-"pct": 0,
+"now": 918.89,
+"pct": 54.05,
 "stock": "inStock"
 },
 "9004A91068": {
@@ -167,7 +167,7 @@
 "price": 341.55,
 "now": 290.32,
 "pct": 15,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "9004A19002": {
 "name": "COIL IGNITION",
@@ -214,9 +214,9 @@
 "48069BZ390": {
 "name": "ARM SUB-ASSY FR SUSPENSION LOWER NO.1 LH",
 "price": 1360.45,
-"now": 1360.45,
-"pct": 0,
-"stock": "inStock"
+"now": 554.57,
+"pct": 59.24,
+"stock": "lowStock"
 },
 "48820BZ070": {
 "name": "LINK ASSY, FR STABIL",
@@ -237,14 +237,14 @@
 "price": 289.8,
 "now": 289.8,
 "pct": 0,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "12361BZ200": {
 "name": "INSULATOR ENGINE MO",
 "price": 422.05,
-"now": 422.05,
-"pct": 0,
-"stock": "inStock"
+"now": 196.91,
+"pct": 53.34,
+"stock": "lowStock"
 },
 "12371BZ170": {
 "name": "INSULATOR ENGINE MO",
@@ -256,6 +256,12 @@
 },
 "failed": [],
 "history": [
+{
+"at": "2026-12-13T16:21+03:00",
+"ok": 36,
+"total": 36,
+"changes": 10
+},
 {
 "at": "2026-12-13T03:02+03:00",
 "ok": 36,
@@ -318,12 +324,6 @@
 },
 {
 "at": "2026-12-07T06:26+03:00",
-"ok": 36,
-"total": 36,
-"changes": 2
-},
-{
-"at": "2026-12-06T16:24+03:00",
 "ok": 36,
 "total": 36,
 "changes": 2
