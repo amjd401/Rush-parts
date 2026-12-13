@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-12T10:41+03:00",
+"checked_at": "2026-12-13T03:02+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -209,7 +209,7 @@
 "price": 1360.45,
 "now": 1360.45,
 "pct": 0,
-"stock": "outOfStock"
+"stock": "inStock"
 },
 "48069BZ390": {
 "name": "ARM SUB-ASSY FR SUSPENSION LOWER NO.1 LH",
@@ -256,6 +256,12 @@
 },
 "failed": [],
 "history": [
+{
+"at": "2026-12-13T03:02+03:00",
+"ok": 36,
+"total": 36,
+"changes": 1
+},
 {
 "at": "2026-12-12T10:41+03:00",
 "ok": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 2
-},
-{
-"at": "2026-12-06T06:55+03:00",
-"ok": 36,
-"total": 36,
-"changes": 3
 }
 ]
 }
