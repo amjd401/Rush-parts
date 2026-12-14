@@ -1,18 +1,18 @@
 {
-"checked_at": "2026-12-14T08:00+03:00",
+"checked_at": "2026-12-15T01:29+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
 "price": 209.3,
-"now": 177.91,
-"pct": 15,
+"now": 163.25,
+"pct": 22,
 "stock": "inStock"
 },
 "88568BZ050": {
 "name": "FILTER AIR",
 "price": 434.7,
-"now": 369.5,
-"pct": 15,
+"now": 339.07,
+"pct": 22,
 "stock": "lowStock"
 },
 "23300BZ010": {
@@ -20,34 +20,34 @@
 "price": 454.25,
 "now": 264,
 "pct": 41.88,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "15601BZ030": {
 "name": "ELEMENT SUB-ASSY OI",
 "price": 88.55,
-"now": 75.27,
-"pct": 15,
+"now": 67.3,
+"pct": 24,
 "stock": "inStock"
 },
 "35303B1010": {
 "name": "a09-19-d03",
 "price": 280.6,
-"now": 238.51,
-"pct": 15,
+"now": 218.87,
+"pct": 22,
 "stock": "inStock"
 },
 "0888681895": {
 "name": "ATF T4 4L",
 "price": 371.45,
-"now": 315.73,
-"pct": 15,
+"now": 282.3,
+"pct": 24,
 "stock": "inStock"
 },
 "0888581016": {
 "name": "DIFFRNTL GR OIL 1L",
 "price": 101.2,
-"now": 101.2,
-"pct": 0,
+"now": 76.91,
+"pct": 24,
 "stock": "outOfStock"
 },
 "0882380270": {
@@ -55,20 +55,20 @@
 "price": 55.78,
 "now": 22.81,
 "pct": 59.11,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "9004A43022": {
 "name": "GASKET",
 "price": 5.05,
-"now": 4.29,
-"pct": 15.05,
+"now": 3.94,
+"pct": 21.98,
 "stock": "inStock"
 },
 "35168B1060": {
 "name": "GASKET TRANSMISSION",
 "price": 57.5,
-"now": 48.88,
-"pct": 14.99,
+"now": 44.85,
+"pct": 22,
 "stock": "inStock"
 },
 "04465BZ250": {
@@ -88,22 +88,22 @@
 "85214B2290": {
 "name": "RUBBER, WIPER BLADE",
 "price": 100.05,
-"now": 85.04,
-"pct": 15,
+"now": 78.04,
+"pct": 22,
 "stock": "inStock"
 },
 "85214B1070": {
 "name": "RUBBER, WIPER BLADE",
 "price": 69,
-"now": 58.65,
-"pct": 15,
+"now": 53.82,
+"pct": 22,
 "stock": "inStock"
 },
 "85243BZ080": {
 "name": "RUBBER, RR WIPER BLA",
 "price": 51.75,
-"now": 43.99,
-"pct": 15,
+"now": 40.37,
+"pct": 21.99,
 "stock": "lowStock"
 },
 "85222B0020": {
@@ -118,7 +118,7 @@
 "price": 345,
 "now": 160.96,
 "pct": 53.34,
-"stock": "lowStock"
+"stock": "outOfStock"
 },
 "85242BZ160": {
 "name": "BLADE, RR WIPER",
@@ -130,8 +130,8 @@
 "16401BZ050": {
 "name": "cAP SUB-ASSY RADIAT",
 "price": 141.45,
-"now": 120.23,
-"pct": 15,
+"now": 110.33,
+"pct": 22,
 "stock": "inStock"
 },
 "160310Y010": {
@@ -139,13 +139,13 @@
 "price": 336.95,
 "now": 160.16,
 "pct": 52.47,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "16100B9490": {
 "name": "PUMP ASSY WATER",
 "price": 683.1,
-"now": 580.64,
-"pct": 15,
+"now": 532.82,
+"pct": 22,
 "stock": "inStock"
 },
 "88501BZ160": {
@@ -153,20 +153,20 @@
 "price": 1999.85,
 "now": 918.89,
 "pct": 54.05,
-"stock": "inStock"
+"stock": "lowStock"
 },
 "9004A91068": {
 "name": "PLUG  SPARK",
 "price": 127.65,
-"now": 108.5,
-"pct": 15,
+"now": 97.01,
+"pct": 24,
 "stock": "inStock"
 },
 "9004A91067": {
 "name": "BELT V-RIBBED",
 "price": 341.55,
-"now": 290.32,
-"pct": 15,
+"now": 266.41,
+"pct": 22,
 "stock": "inStock"
 },
 "9004A19002": {
@@ -257,6 +257,12 @@
 "failed": [],
 "history": [
 {
+"at": "2026-12-15T01:29+03:00",
+"ok": 36,
+"total": 36,
+"changes": 20
+},
+{
 "at": "2026-12-14T08:00+03:00",
 "ok": 36,
 "total": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 1
-},
-{
-"at": "2026-12-07T18:11+03:00",
-"ok": 36,
-"total": 36,
-"changes": 4
 }
 ]
 }
