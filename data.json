@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-15T01:29+03:00",
+"checked_at": "2026-12-15T19:46+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -76,14 +76,14 @@
 "price": 579.6,
 "now": 304.29,
 "pct": 47.5,
-"stock": "inStock"
+"stock": "lowStock"
 },
 "04495BZ160": {
 "name": "SHOE KIT, BRAKE, RR",
 "price": 510.6,
 "now": 249.38,
 "pct": 51.16,
-"stock": "inStock"
+"stock": "lowStock"
 },
 "85214B2290": {
 "name": "RUBBER, WIPER BLADE",
@@ -153,7 +153,7 @@
 "price": 1999.85,
 "now": 918.89,
 "pct": 54.05,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "9004A91068": {
 "name": "PLUG  SPARK",
@@ -195,7 +195,7 @@
 "price": 458.85,
 "now": 458.85,
 "pct": 0,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "48609BZ070": {
 "name": "SUPPORT SUB-ASSY FR",
@@ -256,6 +256,12 @@
 },
 "failed": [],
 "history": [
+{
+"at": "2026-12-15T19:46+03:00",
+"ok": 36,
+"total": 36,
+"changes": 4
+},
 {
 "at": "2026-12-15T01:29+03:00",
 "ok": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 2
-},
-{
-"at": "2026-12-08T07:20+03:00",
-"ok": 36,
-"total": 36,
-"changes": 1
 }
 ]
 }
