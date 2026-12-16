@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-16T11:02+03:00",
+"checked_at": "2026-12-16T21:55+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -20,7 +20,7 @@
 "price": 454.25,
 "now": 264,
 "pct": 41.88,
-"stock": "inStock"
+"stock": "lowStock"
 },
 "15601BZ030": {
 "name": "ELEMENT SUB-ASSY OI",
@@ -55,7 +55,7 @@
 "price": 55.78,
 "now": 22.81,
 "pct": 59.11,
-"stock": "inStock"
+"stock": "lowStock"
 },
 "9004A43022": {
 "name": "GASKET",
@@ -76,7 +76,7 @@
 "price": 579.6,
 "now": 304.29,
 "pct": 47.5,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "04495BZ160": {
 "name": "SHOE KIT, BRAKE, RR",
@@ -118,7 +118,7 @@
 "price": 345,
 "now": 160.96,
 "pct": 53.34,
-"stock": "outOfStock"
+"stock": "lowStock"
 },
 "85242BZ160": {
 "name": "BLADE, RR WIPER",
@@ -139,7 +139,7 @@
 "price": 336.95,
 "now": 160.16,
 "pct": 52.47,
-"stock": "inStock"
+"stock": "lowStock"
 },
 "16100B9490": {
 "name": "PUMP ASSY WATER",
@@ -153,7 +153,7 @@
 "price": 1999.85,
 "now": 918.89,
 "pct": 54.05,
-"stock": "inStock"
+"stock": "lowStock"
 },
 "9004A91068": {
 "name": "PLUG  SPARK",
@@ -188,7 +188,7 @@
 "price": 1183.35,
 "now": 1183.35,
 "pct": 0,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "48530BZ200": {
 "name": "ABSORBER ASSY, SHOCK",
@@ -257,6 +257,12 @@
 "failed": [],
 "history": [
 {
+"at": "2026-12-16T21:55+03:00",
+"ok": 36,
+"total": 36,
+"changes": 7
+},
+{
 "at": "2026-12-16T11:02+03:00",
 "ok": 36,
 "total": 36,
@@ -318,12 +324,6 @@
 },
 {
 "at": "2026-12-09T19:32+03:00",
-"ok": 36,
-"total": 36,
-"changes": 0
-},
-{
-"at": "2026-12-09T05:34+03:00",
 "ok": 36,
 "total": 36,
 "changes": 0
