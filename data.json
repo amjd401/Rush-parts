@@ -1,11 +1,11 @@
 {
-"checked_at": "2026-12-20T04:53+03:00",
+"checked_at": "2026-12-20T17:30+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
 "price": 209.3,
-"now": 163.25,
-"pct": 22,
+"now": 94.06,
+"pct": 55.06,
 "stock": "inStock"
 },
 "88568BZ050": {
@@ -32,9 +32,9 @@
 "35303B1010": {
 "name": "a09-19-d03",
 "price": 280.6,
-"now": 218.87,
-"pct": 22,
-"stock": "inStock"
+"now": 115.33,
+"pct": 58.9,
+"stock": "lowStock"
 },
 "0888681895": {
 "name": "ATF T4 4L",
@@ -104,7 +104,7 @@
 "price": 51.75,
 "now": 40.37,
 "pct": 21.99,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "85222B0020": {
 "name": "BLADE, FR WIPER, LH",
@@ -179,8 +179,8 @@
 "48510BZD00": {
 "name": "ABSORBER ASSY, SHOCK",
 "price": 1183.35,
-"now": 1183.35,
-"pct": 0,
+"now": 575.43,
+"pct": 51.37,
 "stock": "inStock"
 },
 "48520BZ840": {
@@ -257,6 +257,12 @@
 "failed": [],
 "history": [
 {
+"at": "2026-12-20T17:30+03:00",
+"ok": 36,
+"total": 36,
+"changes": 4
+},
+{
 "at": "2026-12-20T04:53+03:00",
 "ok": 36,
 "total": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 20
-},
-{
-"at": "2026-12-14T08:00+03:00",
-"ok": 36,
-"total": 36,
-"changes": 0
 }
 ]
 }
