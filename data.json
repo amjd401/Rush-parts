@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-21T02:29+03:00",
+"checked_at": "2026-12-21T18:04+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -34,7 +34,7 @@
 "price": 280.6,
 "now": 115.33,
 "pct": 58.9,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "0888681895": {
 "name": "ATF T4 4L",
@@ -139,7 +139,7 @@
 "price": 336.95,
 "now": 160.16,
 "pct": 52.47,
-"stock": "inStock"
+"stock": "lowStock"
 },
 "16100B9490": {
 "name": "PUMP ASSY WATER",
@@ -244,7 +244,7 @@
 "price": 422.05,
 "now": 196.91,
 "pct": 53.34,
-"stock": "lowStock"
+"stock": "outOfStock"
 },
 "12371BZ170": {
 "name": "INSULATOR ENGINE MO",
@@ -256,6 +256,12 @@
 },
 "failed": [],
 "history": [
+{
+"at": "2026-12-21T18:04+03:00",
+"ok": 36,
+"total": 36,
+"changes": 3
+},
 {
 "at": "2026-12-21T02:29+03:00",
 "ok": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 0
-},
-{
-"at": "2026-12-15T19:46+03:00",
-"ok": 36,
-"total": 36,
-"changes": 4
 }
 ]
 }
