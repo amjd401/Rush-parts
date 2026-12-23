@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-23T08:55+03:00",
+"checked_at": "2026-12-23T22:57+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -34,7 +34,7 @@
 "price": 280.6,
 "now": 115.33,
 "pct": 58.9,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "0888681895": {
 "name": "ATF T4 4L",
@@ -181,7 +181,7 @@
 "price": 1183.35,
 "now": 575.43,
 "pct": 51.37,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "48520BZ840": {
 "name": "ABSORBER ASSY SHOCK FR LH",
@@ -257,6 +257,12 @@
 "failed": [],
 "history": [
 {
+"at": "2026-12-23T22:57+03:00",
+"ok": 36,
+"total": 36,
+"changes": 2
+},
+{
 "at": "2026-12-23T08:55+03:00",
 "ok": 36,
 "total": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 0
-},
-{
-"at": "2026-12-17T22:43+03:00",
-"ok": 36,
-"total": 36,
-"changes": 2
 }
 ]
 }
