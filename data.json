@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-28T11:03+03:00",
+"checked_at": "2026-12-28T21:58+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -244,7 +244,7 @@
 "price": 422.05,
 "now": 196.91,
 "pct": 53.34,
-"stock": "outOfStock"
+"stock": "inStock"
 },
 "12371BZ170": {
 "name": "INSULATOR ENGINE MO",
@@ -256,6 +256,12 @@
 },
 "failed": [],
 "history": [
+{
+"at": "2026-12-28T21:58+03:00",
+"ok": 36,
+"total": 36,
+"changes": 1
+},
 {
 "at": "2026-12-28T11:03+03:00",
 "ok": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 0
-},
-{
-"at": "2026-12-22T22:16+03:00",
-"ok": 36,
-"total": 36,
-"changes": 2
 }
 ]
 }
