@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-28T21:58+03:00",
+"checked_at": "2026-12-29T13:52+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -139,7 +139,7 @@
 "price": 336.95,
 "now": 160.16,
 "pct": 52.47,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "16100B9490": {
 "name": "PUMP ASSY WATER",
@@ -257,6 +257,12 @@
 "failed": [],
 "history": [
 {
+"at": "2026-12-29T13:52+03:00",
+"ok": 36,
+"total": 36,
+"changes": 1
+},
+{
 "at": "2026-12-28T21:58+03:00",
 "ok": 36,
 "total": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 2
-},
-{
-"at": "2026-12-23T08:55+03:00",
-"ok": 36,
-"total": 36,
-"changes": 0
 }
 ]
 }
