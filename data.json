@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-31T05:37+03:00",
+"checked_at": "2026-12-31T21:41+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -13,7 +13,7 @@
 "price": 434.7,
 "now": 339.07,
 "pct": 22,
-"stock": "lowStock"
+"stock": "outOfStock"
 },
 "23300BZ010": {
 "name": "FILTER ASSY FUEL",
@@ -34,7 +34,7 @@
 "price": 280.6,
 "now": 115.33,
 "pct": 58.9,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "0888681895": {
 "name": "ATF T4 4L",
@@ -62,7 +62,7 @@
 "price": 5.05,
 "now": 3.94,
 "pct": 21.98,
-"stock": "inStock"
+"stock": "lowStock"
 },
 "35168B1060": {
 "name": "GASKET TRANSMISSION",
@@ -76,7 +76,7 @@
 "price": 579.6,
 "now": 304.29,
 "pct": 47.5,
-"stock": "inStock"
+"stock": "lowStock"
 },
 "04495BZ160": {
 "name": "SHOE KIT, BRAKE, RR",
@@ -118,7 +118,7 @@
 "price": 345,
 "now": 160.96,
 "pct": 53.34,
-"stock": "lowStock"
+"stock": "outOfStock"
 },
 "85242BZ160": {
 "name": "BLADE, RR WIPER",
@@ -139,7 +139,7 @@
 "price": 336.95,
 "now": 160.16,
 "pct": 52.47,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "16100B9490": {
 "name": "PUMP ASSY WATER",
@@ -181,7 +181,7 @@
 "price": 1183.35,
 "now": 575.43,
 "pct": 51.37,
-"stock": "lowStock"
+"stock": "outOfStock"
 },
 "48520BZ840": {
 "name": "ABSORBER ASSY SHOCK FR LH",
@@ -244,7 +244,7 @@
 "price": 422.05,
 "now": 196.91,
 "pct": 53.34,
-"stock": "inStock"
+"stock": "outOfStock"
 },
 "12371BZ170": {
 "name": "INSULATOR ENGINE MO",
@@ -256,6 +256,12 @@
 },
 "failed": [],
 "history": [
+{
+"at": "2026-12-31T21:41+03:00",
+"ok": 36,
+"total": 36,
+"changes": 8
+},
 {
 "at": "2026-12-31T05:37+03:00",
 "ok": 36,
@@ -318,12 +324,6 @@
 },
 {
 "at": "2026-12-25T22:48+03:00",
-"ok": 36,
-"total": 36,
-"changes": 0
-},
-{
-"at": "2026-12-25T08:55+03:00",
 "ok": 36,
 "total": 36,
 "changes": 0
