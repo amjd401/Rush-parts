@@ -1,11 +1,11 @@
 {
-"checked_at": "2026-12-31T21:41+03:00",
+"checked_at": "2027-01-01T11:12+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
 "price": 209.3,
-"now": 94.06,
-"pct": 55.06,
+"now": 163.25,
+"pct": 22,
 "stock": "inStock"
 },
 "88568BZ050": {
@@ -18,8 +18,8 @@
 "23300BZ010": {
 "name": "FILTER ASSY FUEL",
 "price": 454.25,
-"now": 264,
-"pct": 41.88,
+"now": 354.32,
+"pct": 22,
 "stock": "lowStock"
 },
 "15601BZ030": {
@@ -32,8 +32,8 @@
 "35303B1010": {
 "name": "a09-19-d03",
 "price": 280.6,
-"now": 115.33,
-"pct": 58.9,
+"now": 218.87,
+"pct": 22,
 "stock": "inStock"
 },
 "0888681895": {
@@ -53,8 +53,8 @@
 "0882380270": {
 "name": "BRAKE FLUID DOT3",
 "price": 55.78,
-"now": 22.81,
-"pct": 59.11,
+"now": 42.39,
+"pct": 24.01,
 "stock": "lowStock"
 },
 "9004A43022": {
@@ -62,7 +62,7 @@
 "price": 5.05,
 "now": 3.94,
 "pct": 21.98,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "35168B1060": {
 "name": "GASKET TRANSMISSION",
@@ -74,15 +74,15 @@
 "04465BZ250": {
 "name": "PAD KIT, DISC BRAKE",
 "price": 579.6,
-"now": 304.29,
-"pct": 47.5,
+"now": 452.09,
+"pct": 22,
 "stock": "lowStock"
 },
 "04495BZ160": {
 "name": "SHOE KIT, BRAKE, RR",
 "price": 510.6,
-"now": 249.38,
-"pct": 51.16,
+"now": 398.27,
+"pct": 22,
 "stock": "lowStock"
 },
 "85214B2290": {
@@ -116,16 +116,16 @@
 "85212B0020": {
 "name": "BLADE, FR WIPER, RH",
 "price": 345,
-"now": 160.96,
-"pct": 53.34,
+"now": 345,
+"pct": 0,
 "stock": "outOfStock"
 },
 "85242BZ160": {
 "name": "BLADE, RR WIPER",
 "price": 144.9,
-"now": 71.48,
-"pct": 50.67,
-"stock": "inStock"
+"now": 144.9,
+"pct": 0,
+"stock": "outOfStock"
 },
 "16401BZ050": {
 "name": "cAP SUB-ASSY RADIAT",
@@ -137,8 +137,8 @@
 "160310Y010": {
 "name": "INLET SUB-ASSY WATE",
 "price": 336.95,
-"now": 160.16,
-"pct": 52.47,
+"now": 262.82,
+"pct": 22,
 "stock": "inStock"
 },
 "16100B9490": {
@@ -151,8 +151,8 @@
 "88501BZ160": {
 "name": "EVAPORATOR SUB-ASSY",
 "price": 1999.85,
-"now": 918.89,
-"pct": 54.05,
+"now": 1999.85,
+"pct": 0,
 "stock": "lowStock"
 },
 "9004A91068": {
@@ -179,8 +179,8 @@
 "48510BZD00": {
 "name": "ABSORBER ASSY, SHOCK",
 "price": 1183.35,
-"now": 575.43,
-"pct": 51.37,
+"now": 1183.35,
+"pct": 0,
 "stock": "outOfStock"
 },
 "48520BZ840": {
@@ -214,8 +214,8 @@
 "48069BZ390": {
 "name": "ARM SUB-ASSY FR SUSPENSION LOWER NO.1 LH",
 "price": 1360.45,
-"now": 554.57,
-"pct": 59.24,
+"now": 1360.45,
+"pct": 0,
 "stock": "lowStock"
 },
 "48820BZ070": {
@@ -242,8 +242,8 @@
 "12361BZ200": {
 "name": "INSULATOR ENGINE MO",
 "price": 422.05,
-"now": 196.91,
-"pct": 53.34,
+"now": 422.05,
+"pct": 0,
 "stock": "outOfStock"
 },
 "12371BZ170": {
@@ -256,6 +256,12 @@
 },
 "failed": [],
 "history": [
+{
+"at": "2027-01-01T11:12+03:00",
+"ok": 36,
+"total": 36,
+"changes": 14
+},
 {
 "at": "2026-12-31T21:41+03:00",
 "ok": 36,
@@ -318,12 +324,6 @@
 },
 {
 "at": "2026-12-26T08:47+03:00",
-"ok": 36,
-"total": 36,
-"changes": 0
-},
-{
-"at": "2026-12-25T22:48+03:00",
 "ok": 36,
 "total": 36,
 "changes": 0
