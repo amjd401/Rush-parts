@@ -1,5 +1,5 @@
 {
-"checked_at": "2027-01-02T01:42+03:00",
+"checked_at": "2027-01-02T14:26+03:00",
 "parts": {
 "17801BZ150": {
 "name": "ELEMENT SUB-ASSY AI",
@@ -76,7 +76,7 @@
 "price": 579.6,
 "now": 452.09,
 "pct": 22,
-"stock": "lowStock"
+"stock": "inStock"
 },
 "04495BZ160": {
 "name": "SHOE KIT, BRAKE, RR",
@@ -257,6 +257,12 @@
 "failed": [],
 "history": [
 {
+"at": "2027-01-02T14:26+03:00",
+"ok": 36,
+"total": 36,
+"changes": 1
+},
+{
 "at": "2027-01-02T01:42+03:00",
 "ok": 36,
 "total": 36,
@@ -321,12 +327,6 @@
 "ok": 36,
 "total": 36,
 "changes": 0
-},
-{
-"at": "2026-12-26T21:03+03:00",
-"ok": 36,
-"total": 36,
-"changes": 1
 }
 ]
 }
